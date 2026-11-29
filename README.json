@@ -16,10 +16,10 @@
             "language": "TypeScript",
             "license": "Apache-2.0",
             "last_commit": "2026-11-25T18:39:25Z",
-            "open_issues": 1477,
+            "open_issues": 1472,
             "owner": "apache",
             "repo": "echarts",
-            "stars": 67819,
+            "stars": 67830,
             "topics": [
               "apache",
               "canvas",
@@ -47,10 +47,10 @@
             "language": "JavaScript",
             "license": "MIT",
             "last_commit": "2026-11-28T00:51:49Z",
-            "open_issues": 826,
+            "open_issues": 827,
             "owner": "plotly",
             "repo": "plotly.js",
-            "stars": 18393,
+            "stars": 18392,
             "topics": [
               "charting-library",
               "charts",
@@ -81,7 +81,7 @@
             "open_issues": 113,
             "owner": "tradingview",
             "repo": "lightweight-charts",
-            "stars": 18012,
+            "stars": 18024,
             "topics": [
               "canvas",
               "charting",
@@ -112,7 +112,7 @@
             "open_issues": 287,
             "owner": "apexcharts",
             "repo": "apexcharts.js",
-            "stars": 15188,
+            "stars": 15189,
             "topics": [
               "charts",
               "data-visualization",
@@ -141,7 +141,7 @@
             "open_issues": 2,
             "owner": "jacomyal",
             "repo": "sigma.js",
-            "stars": 12256,
+            "stars": 12260,
             "topics": [
               "data-visualization",
               "graph",
@@ -166,11 +166,11 @@
             "id": 211381955,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-27T21:30:48Z",
+            "last_commit": "2026-11-29T17:10:57Z",
             "open_issues": 137,
             "owner": "leeoniya",
             "repo": "uPlot",
-            "stars": 10680,
+            "stars": 10682,
             "topics": [
               "analytics",
               "chart",
@@ -204,11 +204,11 @@
             "id": 9906653,
             "language": "Ruby",
             "license": "MIT",
-            "last_commit": "2026-10-22T20:17:13Z",
+            "last_commit": "2026-11-28T21:22:54Z",
             "open_issues": 7,
             "owner": "ankane",
             "repo": "chartkick",
-            "stars": 6525,
+            "stars": 6524,
             "topics": [
               "chartjs",
               "charts",
@@ -466,7 +466,7 @@
                 "open_issues": 75,
                 "owner": "plouc",
                 "repo": "nivo",
-                "stars": 14142,
+                "stars": 14144,
                 "topics": [
                   "canvas",
                   "charts",
@@ -496,7 +496,7 @@
                 "open_issues": 95,
                 "owner": "FormidableLabs",
                 "repo": "victory",
-                "stars": 11265,
+                "stars": 11267,
                 "topics": [
                   "charts",
                   "d3",
@@ -658,7 +658,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T17:42:40.210Z",
+    "last_updated": "2026-11-29T18:05:25.007Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of the best charting and dataviz resources that developers may find useful, including the best JavaScript charting libraries",
@@ -667,7 +667,7 @@
       "language": null,
       "license": "MIT",
       "last_commit": "2024-02-18T16:12:11Z",
-      "open_issues": 16,
+      "open_issues": 17,
       "owner": "zingchart",
       "repo": "awesome-charting",
       "stars": 2122,
