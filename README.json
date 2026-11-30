@@ -16,10 +16,10 @@
             "language": "TypeScript",
             "license": "Apache-2.0",
             "last_commit": "2026-11-25T18:39:25Z",
-            "open_issues": 1472,
+            "open_issues": 1478,
             "owner": "apache",
             "repo": "echarts",
-            "stars": 67830,
+            "stars": 67839,
             "topics": [
               "apache",
               "canvas",
@@ -46,11 +46,11 @@
             "id": 45646037,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T00:51:49Z",
-            "open_issues": 827,
+            "last_commit": "2026-11-30T21:19:26Z",
+            "open_issues": 831,
             "owner": "plotly",
             "repo": "plotly.js",
-            "stars": 18392,
+            "stars": 18391,
             "topics": [
               "charting-library",
               "charts",
@@ -81,7 +81,7 @@
             "open_issues": 113,
             "owner": "tradingview",
             "repo": "lightweight-charts",
-            "stars": 18024,
+            "stars": 18040,
             "topics": [
               "canvas",
               "charting",
@@ -108,8 +108,8 @@
             "id": 142177378,
             "language": "JavaScript",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-27T18:54:38Z",
-            "open_issues": 287,
+            "last_commit": "2026-11-30T15:40:50Z",
+            "open_issues": 273,
             "owner": "apexcharts",
             "repo": "apexcharts.js",
             "stars": 15189,
@@ -166,11 +166,11 @@
             "id": 211381955,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-29T17:10:57Z",
+            "last_commit": "2026-11-30T05:32:00Z",
             "open_issues": 137,
             "owner": "leeoniya",
             "repo": "uPlot",
-            "stars": 10682,
+            "stars": 10684,
             "topics": [
               "analytics",
               "chart",
@@ -204,7 +204,7 @@
             "id": 9906653,
             "language": "Ruby",
             "license": "MIT",
-            "last_commit": "2026-11-28T21:22:54Z",
+            "last_commit": "2026-11-30T21:21:39Z",
             "open_issues": 7,
             "owner": "ankane",
             "repo": "chartkick",
@@ -376,6 +376,68 @@
             "topics": []
           },
           "first_seen": "2026-08-28T20:58:16.233Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Depth",
+          "description": "Framework-agnostic canvas charts for cumulative order-book depth.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Professional framework-agnostic canvas order-book depth chart for web trading interfaces.",
+            "homepage": "https://rekurt.github.io/depth/",
+            "id": 1266899954,
+            "language": "TypeScript",
+            "license": "MIT",
+            "last_commit": "2026-10-14T22:02:46Z",
+            "open_issues": 0,
+            "owner": "rekurt",
+            "repo": "depth",
+            "stars": 2,
+            "topics": [
+              "canvas",
+              "depth-chart",
+              "fintech",
+              "orderbook",
+              "trading",
+              "typescript"
+            ]
+          },
+          "first_seen": "2026-11-30T22:49:52.747Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Quotelinks Stock Charts",
+          "description": "Zero-dependency SVG stock charts (analyst targets, ratings, price, dividends, EPS) rendered from your JSON.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Zero-dependency SVG stock chart widgets: analyst price targets, ratings gauge, price chart, dividends, EPS. You supply the JSON.",
+            "homepage": "https://quotelinks.github.io/stock-charts/examples/",
+            "id": 1437671462,
+            "language": "JavaScript",
+            "license": "MIT",
+            "last_commit": "2026-10-28T22:26:11Z",
+            "open_issues": 0,
+            "owner": "quotelinks",
+            "repo": "stock-charts",
+            "stars": 1,
+            "topics": [
+              "analyst-ratings",
+              "charts",
+              "data-visualization",
+              "dividends",
+              "earnings",
+              "finance",
+              "javascript",
+              "price-targets",
+              "stock-chart",
+              "stock-market",
+              "web-components",
+              "widget"
+            ]
+          },
+          "first_seen": "2026-11-30T22:49:52.747Z"
         }
       ],
       "title": "Free and Open Source Libraries"
@@ -463,7 +525,7 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-07-21T02:46:40Z",
-                "open_issues": 75,
+                "open_issues": 76,
                 "owner": "plouc",
                 "repo": "nivo",
                 "stars": 14144,
@@ -496,7 +558,7 @@
                 "open_issues": 95,
                 "owner": "FormidableLabs",
                 "repo": "victory",
-                "stars": 11267,
+                "stars": 11270,
                 "topics": [
                   "charts",
                   "d3",
@@ -574,11 +636,11 @@
                 "id": 58237167,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-25T19:49:21Z",
-                "open_issues": 111,
+                "last_commit": "2026-11-30T22:45:22Z",
+                "open_issues": 1,
                 "owner": "reactchartjs",
                 "repo": "react-chartjs-2",
-                "stars": 6940,
+                "stars": 6939,
                 "topics": [
                   "chart",
                   "charting-library",
@@ -647,6 +709,48 @@
                 ]
               },
               "first_seen": "2026-08-28T20:58:16.233Z"
+            },
+            {
+              "node_type": "item",
+              "title": "ChartslibraryUI",
+              "description": "Dashboard-ready React chart components (line, bar, waterfall, cohort heatmap, funnel and more) with one consistent style, each a single dependency-free TypeScript file added with the shadcn CLI.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "React charts for the dashboards you're actually building. 26 free MIT chart components, one file each, no chart library underneath. Install with the shadcn CLI.",
+                "homepage": "https://chartslibraryui.com",
+                "id": 1475462970,
+                "language": "TypeScript",
+                "license": "NOASSERTION",
+                "last_commit": "2026-11-30T18:48:30Z",
+                "open_issues": 0,
+                "owner": "chartslibraryui",
+                "repo": "chartslibraryui",
+                "stars": 1,
+                "topics": [
+                  "accessibility",
+                  "analytics",
+                  "chart-components",
+                  "charts",
+                  "components",
+                  "dark-mode",
+                  "dashboard",
+                  "data-visualization",
+                  "finance",
+                  "kpi",
+                  "nextjs",
+                  "react",
+                  "react-charts",
+                  "saas",
+                  "shadcn",
+                  "shadcn-registry",
+                  "shadcn-ui",
+                  "svg",
+                  "typescript",
+                  "ui-components"
+                ]
+              },
+              "first_seen": "2026-11-30T22:49:52.747Z"
             }
           ],
           "description": null,
@@ -658,7 +762,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T18:05:25.007Z",
+    "last_updated": "2026-11-30T22:49:52.747Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of the best charting and dataviz resources that developers may find useful, including the best JavaScript charting libraries",
@@ -666,8 +770,8 @@
       "id": 52045536,
       "language": null,
       "license": "MIT",
-      "last_commit": "2024-02-18T16:12:11Z",
-      "open_issues": 17,
+      "last_commit": "2026-11-30T20:19:46Z",
+      "open_issues": 14,
       "owner": "zingchart",
       "repo": "awesome-charting",
       "stars": 2122,
@@ -679,7 +783,7 @@
         "open-source"
       ]
     },
-    "original_repository_sha": "0047276add8f2809e9130b45c227d546750ca96b",
+    "original_repository_sha": "df36cb83318119effbfcd34303b9cb5bf42c96cc",
     "enhanced_repository": "enhansome/enhansome-charting",
     "enhanced_repository_description": null,
     "title": "Awesome charting with stars"

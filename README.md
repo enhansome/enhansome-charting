@@ -4,7 +4,7 @@
 
 A curated list of chart and dataviz resources that developers may find useful. Focused on relevant and currently active JavaScript charting libraries for different use cases. Ordered alphabetically in each category.
 
-*Inspired by the [Awesome](https://github.com/sindresorhus/awesome) ⭐ 544,852 | 🐛 103 | 📅 2026-09-02 thing.*
+*Inspired by the [Awesome](https://github.com/sindresorhus/awesome) ⭐ 545,489 | 🐛 102 | 📅 2026-09-02 thing.*
 
 Brought to you by
 
@@ -12,7 +12,7 @@ Brought to you by
 
 A declarative, efficient, and simple JavaScript library for building responsive charts
 
-[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 544,852 | 🐛 103 | 📅 2026-09-02 [![Build Status](https://travis-ci.org/zingchart/awesome-charting.svg?branch=master)](https://travis-ci.org/zingchart/awesome-charting)
+[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 545,489 | 🐛 102 | 📅 2026-09-02 [![Build Status](https://travis-ci.org/zingchart/awesome-charting.svg?branch=master)](https://travis-ci.org/zingchart/awesome-charting)
 
 **Table of Contents**
 
@@ -31,23 +31,26 @@ A declarative, efficient, and simple JavaScript library for building responsive 
 * [Highcharts](http://www.highcharts.com/) - A series of charting libraries for a variety of uses. Can be compatible back to IE6.
 * [JSCharting](https://JSCharting.com/) - Integrated suite of charting libraries with traditional charts types plus maps, stock, Gantt, grid and org charts in one package.
 * [Kendo UI](https://www.telerik.com/kendo-ui) - Premium charting library with native UI components available for Angular, React, and Vue.
+* [RevoGrid Charts](https://github.com/revolist/charts) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-06 - Interactive JavaScript charts for reports and dashboards, with zoom, annotations, and export. Commercial with a [30-day trial](https://rv-grid.com/trial).
 * [ZingChart](http://www.zingchart.com) - Built to render large data sets other libraries can't handle. Super customizable styling and new features added often. Everything in one modular library.
 
 ## Free and Open Source Libraries
 
-* [ECharts](https://github.com/ecomfe/echarts) ⭐ 67,830 | 🐛 1,472 | 🌐 TypeScript | 📅 2026-11-25 - A powerful charting and visualization library for browser.
-* [Plotly](https://github.com/plotly/plotly.js) ⭐ 18,392 | 🐛 827 | 🌐 JavaScript | 📅 2026-11-28 - Built on top of d3 and stack.gl, allowing users to create basic charts and SVG maps.
-* [lightweight-charts](https://github.com/tradingview/lightweight-charts) ⭐ 18,024 | 🐛 113 | 🌐 TypeScript | 📅 2026-11-27 - Financial lightweight charts built with HTML5 canvas
-* [apexcharts.js](https://github.com/apexcharts/apexcharts.js) ⭐ 15,189 | 🐛 287 | 🌐 JavaScript | 📅 2026-11-27 - A JavaScript Chart Library with simple API.
+* [ECharts](https://github.com/ecomfe/echarts) ⭐ 67,839 | 🐛 1,478 | 🌐 TypeScript | 📅 2026-11-25 - A powerful charting and visualization library for browser.
+* [Plotly](https://github.com/plotly/plotly.js) ⭐ 18,391 | 🐛 831 | 🌐 JavaScript | 📅 2026-11-30 - Built on top of d3 and stack.gl, allowing users to create basic charts and SVG maps.
+* [lightweight-charts](https://github.com/tradingview/lightweight-charts) ⭐ 18,040 | 🐛 113 | 🌐 TypeScript | 📅 2026-11-27 - Financial lightweight charts built with HTML5 canvas
+* [apexcharts.js](https://github.com/apexcharts/apexcharts.js) ⭐ 15,189 | 🐛 273 | 🌐 JavaScript | 📅 2026-11-30 - A JavaScript Chart Library with simple API.
 * [sigma.js](https://github.com/jacomyal/sigma.js) ⭐ 12,260 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-27 - Graphs / Network diagram library built with canvas.
-* [μPlot](https://github.com/leeoniya/uPlot) ⭐ 10,682 | 🐛 137 | 🌐 JavaScript | 📅 2026-11-29 - A small (< 25 KB min), fast chart for time series, lines, areas, ohlc & bars.
-* [Chartkick](https://github.com/ankane/chartkick) ⭐ 6,524 | 🐛 7 | 🌐 Ruby | 📅 2026-11-28 - JavaScript charts with one line of Ruby.
+* [μPlot](https://github.com/leeoniya/uPlot) ⭐ 10,684 | 🐛 137 | 🌐 JavaScript | 📅 2026-11-30 - A small (< 25 KB min), fast chart for time series, lines, areas, ohlc & bars.
+* [Chartkick](https://github.com/ankane/chartkick) ⭐ 6,524 | 🐛 7 | 🌐 Ruby | 📅 2026-11-30 - JavaScript charts with one line of Ruby.
 * [dygraphs](https://github.com/danvk/dygraphs) ⭐ 3,240 | 🐛 265 | 🌐 JavaScript | 📅 2026-07-29 - Interactive zoomable time series charts.
 * [Plottable](https://github.com/palantir/plottable) ⭐ 3,133 | 🐛 336 | 🌐 TypeScript | 📅 2026-11-25 - Library with OOP style syntax to build charts.
 * [Smoothie Charts](https://github.com/joewalnes/smoothie) ⭐ 2,275 | 🐛 28 | 🌐 JavaScript | 📅 2023-01-08 - JavaScript charts for realtime streaming data.
 * [QuickChart](https://github.com/typpo/quickchart) ⭐ 2,057 | 🐛 45 | 🌐 JavaScript | 📅 2026-10-12 - Web API that renders static chart images.
 * [Graphosaurus](https://github.com/frewsxcv/graphosaurus) ⭐ 390 | 🐛 22 | 🌐 JavaScript | 📅 2022-03-03 - 3D graph viewer powered by WebGL (three.js)
 * [EJSChart](https://github.com/EmpriseCorporation/EJSCharts) ⭐ 34 | 🐛 0 | 🌐 HTML | 📅 2016-02-03 - enterprise ready charting library.
+* [Depth](https://github.com/rekurt/depth) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-14 - Framework-agnostic canvas charts for cumulative order-book depth.
+* [Quotelinks Stock Charts](https://github.com/quotelinks/stock-charts) ⭐ 1 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-28 - Zero-dependency SVG stock charts (analyst targets, ratings, price, dividends, EPS) rendered from your JSON.
 * [Billboard.js](https://naver.github.io/billboard.js/) - a fork of C3 that tracks D3 releases more closely.
 * [C3.js](http://c3js.org/) - D3 based reusable chart library.
 * [Chart.js](http://www.chartjs.org/) - Tiny library (11kb!) including core chart types.
@@ -92,13 +95,14 @@ A declarative, efficient, and simple JavaScript library for building responsive 
 
 ### React
 
-* [nivo](https://github.com/plouc/nivo) ⭐ 14,144 | 🐛 75 | 🌐 TypeScript | 📅 2026-07-21 - React components to easily build dataviz apps, built on top of D3.
-* [Victory](https://github.com/FormidableLabs/victory) ⭐ 11,267 | 🐛 95 | 🌐 HTML | 📅 2026-11-20 - A collection of composable React components for building interactive data visualizations
+* [nivo](https://github.com/plouc/nivo) ⭐ 14,144 | 🐛 76 | 🌐 TypeScript | 📅 2026-07-21 - React components to easily build dataviz apps, built on top of D3.
+* [Victory](https://github.com/FormidableLabs/victory) ⭐ 11,270 | 🐛 95 | 🌐 HTML | 📅 2026-11-20 - A collection of composable React components for building interactive data visualizations
 * [react-vis](https://github.com/uber/react-vis) ⭐ 8,780 | 🐛 343 | 🌐 JavaScript | 📅 2024-12-18 - a composable visualization system by Uber
 * [react-vis](https://github.com/uber-common/react-vis) ⭐ 8,780 | 🐛 343 | 🌐 JavaScript | 📅 2024-12-18 - A collection of React components to render common data visualization charts
-* [react-chart-js](https://github.com/jerairrest/react-chartjs-2) ⭐ 6,940 | 🐛 111 | 🌐 TypeScript | 📅 2026-11-25 - React wrapper for Chart.js
+* [react-chart-js](https://github.com/jerairrest/react-chartjs-2) ⭐ 6,939 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-30 - React wrapper for Chart.js
 * [react-d3](https://github.com/esbullington/react-d3) ⚠️ Archived - Charting library that relies on React for generating SVG markup and d3 to calculate path values.
 * [react-muze](https://github.com/chartshq/react-muze) ⭐ 17 | 🐛 4 | 🌐 TypeScript | 📅 2020-10-16 - React wrapper for [muze](https://muzejs.org/) (free data visualization library for creating exploratory data visualizations in browser, using WebAssembly)
+* [ChartslibraryUI](https://github.com/chartslibraryui/chartslibraryui) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-30 - Dashboard-ready React chart components (line, bar, waterfall, cohort heatmap, funnel and more) with one consistent style, each a single dependency-free TypeScript file added with the shadcn CLI.
 * [vx](https://vx-demo.now.sh/) collection of reusable low-level visualization components, on top of d3
 * [Potion](http://numberpicture.com/build) - Low-level building blocks for constructing animated visualizations with React & D3.
 * [recharts](http://recharts.org) - Redefined chart library built with React and D3
@@ -115,4 +119,4 @@ A declarative, efficient, and simple JavaScript library for building responsive 
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
